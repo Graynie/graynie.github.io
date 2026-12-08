@@ -37,7 +37,7 @@
     <link rel="stylesheet" href="./galleries/illustrations.css?v=1">
     <link rel="stylesheet" href="./galleries/studio-photography.css?v=1">
     <link rel="stylesheet" href="./galleries/events.css?v=1">
-    <link rel="stylesheet" href="./galleries/motion-graphics.css?v=1">
+    <link rel="stylesheet" href="./galleries/motion-graphics.css?v=3">
     <link rel="stylesheet" href="./galleries/video-editing.css?v=1">
     <link rel="stylesheet" href="./galleries/interfaces.css?v=1">
     <link rel="stylesheet" href="./galleries/3d-design.css?v=1">
@@ -309,8 +309,7 @@
                                                         </div>
                                                         <div class="homemenu-content text-center">
                                                             <h4 class="homemenu-title">
-                                                                <a href="portafolio.html#interfaces">Diseño de
-                                                                    Interfaces</a>
+                                                                <a href="portafolio.html#interfaces">Branding</a>
                                                             </h4>
                                                         </div>
                                                     </div>
@@ -436,11 +435,12 @@
                         <div class="pf-kicker">
                             CREATIVE ARCHIVE
                             <span>//</span>
-                            GRAYNIE OS
+                            2024 - 2026
                         </div>
 
                         <p class="pf-description">
-                            Diseño, arte y tecnología al servicio de la experiencia.
+                            Diseño, arte y tecnología
+                            Este espacios se encuentra en constante evolución. Cada proyecto es una oportunidad para aprender, crecer y desafiar los límites de la creatividad.
                         </p>
 
                         <a href="#portfolio-projects" class="pf-scroll-cue">
@@ -509,7 +509,7 @@
                         <button type="button" class="pf-tab" id="tab-interfaces" role="tab"
                             aria-controls="panel-interfaces" aria-selected="false" tabindex="-1"
                             data-category="interfaces" style="--pf-tab-accent:#a6cfb0"><i data-lucide="panels-top-left"
-                                aria-hidden="true"></i><span><small>07</small>Diseño de Interfaces</span></button>
+                                aria-hidden="true"></i><span><small>07</small>Branding</span></button>
                         <button type="button" class="pf-tab" id="tab-diseno-3d" role="tab"
                             aria-controls="panel-diseno-3d" aria-selected="false" tabindex="-1"
                             data-category="diseno-3d" style="--pf-tab-accent:#dda4d9"><i data-lucide="box"
@@ -713,51 +713,72 @@
                         </section>
                         <section class="pf-panel" id="panel-motion-graphics" role="tabpanel"
                             aria-labelledby="tab-motion-graphics" tabindex="0" style="--pf-panel-accent:#b29be5" hidden>
-<div class="mg-gallery" id="mg-gallery">
+<div id="mg-gallery" class="mg-room" aria-label="Retro Screen Gallery">
+    <div class="mg-scene" id="mg-scene">
+        <div class="mg-intro">
 
-                                <div class="mg-header">
-                                    <span></span>
-                                    <span id="mg-counter">00 / 00</span>
-                                </div>
+    <h2>
+        MOTION<br>
+        GRAPHICS
+        <span class="mg-color-bars">
+            <i></i><i></i><i></i>
+        </span>
+    </h2>
 
-                                <div class="mg-stage" id="mg-stage" tabindex="0"
-                                    aria-label="Carrusel de motion graphics">
+    <p>
+        Animación, diseño en movimiento
+        y narrativas visuales.
+    </p>
+    <div class="mg-intro-line"></div>
 
-                                    <div class="mg-halo"></div>
+<div class="mg-playlist" id="mg-playlist">
+    <!-- JavaScript generará los proyectos aquí -->
+</div>
 
-                                    <div class="mg-track" id="mg-track"></div>
 
-                                    <p class="mg-empty" id="mg-empty">
-                                        Cargando proyectos...
-                                    </p>
+</div>
+<button
+    type="button"
+    class="mg-back-room"
+    id="mg-back-room"
+    hidden
+>
+    ← VOLVER A LA HABITACIÓN
+</button>
 
-                                </div>
+<!-- TELEVISOR INDEPENDIENTE PARA VISTA DE ENFOQUE -->
+<div class="mg-focus-tv" id="mg-focus-tv">
 
-                                <div class="mg-navigation">
+    <div class="mg-focus-screen" id="mg-focus-screen"></div>
 
-                                    <button class="mg-arrow" id="mg-prev" type="button" aria-label="Proyecto anterior">
-                                        <i data-lucide="chevron-left"></i>
-                                    </button>
+    <img
+        class="mg-focus-frame"
+        src="assets/portfolio/motion-graphics/scene/tv-01.png"
+        alt=""
+    >
 
-                                    <div class="mg-project-info" aria-live="polite">
-                                        <h3 id="mg-title">Motion Graphics</h3>
-                                        <span id="mg-subtitle">CREATIVE ARCHIVE</span>
-                                    </div>
+</div>
 
-                                    <button class="mg-arrow" id="mg-next" type="button" aria-label="Proyecto siguiente">
-                                        <i data-lucide="chevron-right"></i>
-                                    </button>
-
-                                </div>
-
-                                <div class="mg-pagination" id="mg-pagination"></div>
-
-                                <div class="mg-footer">
-                                    <span>← → NAVEGAR</span>
-                                    <span>CLICK / VER PROYECTO</span>
-                                </div>
-
-                            </div>
+        <div class="mg-lamp-glow"></div>
+        <div class="mg-tv-stack">
+            <button class="mg-screen mg-screen-1" type="button" data-channel="1" aria-label="Canal 1"><span>CH 01</span></button>
+            <button class="mg-screen mg-screen-2" type="button" data-channel="2" aria-label="Canal 2"><span>CH 02</span></button>
+            <button class="mg-screen mg-screen-3" type="button" data-channel="3" aria-label="Canal 3"><span>CH 03</span></button>
+            <button class="mg-screen mg-screen-4" type="button" data-channel="4" aria-label="Canal 4"><span>CH 04</span></button>
+            <button class="mg-screen mg-screen-5" type="button" data-channel="5" aria-label="Canal 5"><span>CH 05</span></button>
+            <img class="mg-tv-frame" data-file="tvs_off.png" alt="" decoding="async">
+            <img class="mg-tv-frame mg-lamp-on" data-file="tvs_on.png" alt="" decoding="async">
+            <button class="mg-lamp-toggle" type="button" aria-label="Encender o apagar lámpara" aria-pressed="true"></button>
+        </div>
+        <img class="mg-side mg-books" data-file="Books.png" alt="" decoding="async">
+        <img class="mg-side mg-camera" data-file="Camera.png" alt="" decoding="async">
+        <img class="mg-prop mg-plant " data-file="plant-base.png" style="--x:83%;--y:-3%;--w:18%;--z:10" alt="" decoding="async">
+        <img class="mg-prop mg-plant mg-vine" data-file="plant-vine-01.png" style="--x:91%;--y:6%;--w:8%;--z:9" alt="" decoding="async">
+        <img class="mg-prop mg-plant mg-vine" data-file="plant-vine-02.png" style="--x:85%;--y:5%;--w:8%;--z:9" alt="" decoding="async">
+        <img class="mg-prop mg-plant mg-vine" data-file="plant-vine-03.png" style="--x:79%;--y:3%;--w:9%;--z:9" alt="" decoding="async">
+    </div>
+    <div class="mg-room-caption"><span>RETRO SCREEN GALLERY</span><span id="mg-channel">CH 01 / 05</span></div>
+</div>
                         </section>
                         <section class="pf-panel" id="panel-edicion-video" role="tabpanel"
                             aria-labelledby="tab-edicion-video" tabindex="0" style="--pf-panel-accent:#e4b091" hidden>
@@ -817,7 +838,7 @@
                                 </div>
 
                                 <div class="ui-stage" id="ui-stage" tabindex="0"
-                                    aria-label="Carrusel de diseño de interfaces">
+                                    aria-label="Carrusel de Branding">
 
                                     <div class="ui-halo"></div>
 
@@ -836,7 +857,7 @@
                                     </button>
 
                                     <div class="ui-project-info" aria-live="polite">
-                                        <h3 id="ui-title">Diseño de Interfaces</h3>
+                                        <h3 id="ui-title">Branding</h3>
                                         <span id="ui-subtitle">CREATIVE ARCHIVE</span>
                                     </div>
 
@@ -1277,73 +1298,8 @@
 
 </dialog>
     <script src="./galleries/events.js?v=1"></script>
-<dialog id="mg-lightbox" class="mg-lightbox">
 
-    <button id="mg-close" type="button"
-        aria-label="Cerrar proyecto">
-        <i data-lucide="x"></i>
-    </button>
-
-    <!-- IMAGEN DEL PROYECTO -->
-
-    <div class="mg-lightbox-media">
-        <img id="mg-lightbox-image"
-            
-            alt="Proyecto de motion graphics">
-    </div>
-
-    <!-- INFORMACIÓN DEL PROYECTO -->
-
-    <div class="mg-lightbox-info">
-
-        <div class="mg-lightbox-category">
-            Motion Graphics
-        </div>
-
-        <h2 id="mg-lightbox-title">
-            Proyecto
-        </h2>
-
-        <p id="mg-lightbox-description"></p>
-
-        <div class="mg-lightbox-divider"></div>
-
-        <!-- HERRAMIENTAS -->
-
-        <div class="mg-lightbox-tools">
-
-            <h3>Herramientas</h3>
-
-            <div id="mg-lightbox-software"
-                class="mg-software-list">
-            </div>
-
-        </div>
-
-        <!-- NAVEGACIÓN -->
-
-        <div class="mg-lightbox-navigation">
-
-            <button id="mg-lightbox-prev"
-                type="button"
-                aria-label="Proyecto anterior">
-                <i data-lucide="chevron-left"></i>
-            </button>
-
-            <div id="mg-lightbox-dots"></div>
-
-            <button id="mg-lightbox-next"
-                type="button"
-                aria-label="Proyecto siguiente">
-                <i data-lucide="chevron-right"></i>
-            </button>
-
-        </div>
-
-    </div>
-
-</dialog>
-    <script src="./galleries/motion-graphics.js?v=1"></script>
+    <script src="./galleries/motion-graphics.js?v=3"></script>
 <dialog id="ve-lightbox" class="ve-lightbox">
 
     <button id="ve-close" type="button"
@@ -1423,7 +1379,7 @@
     <div class="ui-lightbox-media">
         <img id="ui-lightbox-image"
             
-            alt="Proyecto de diseño de interfaces">
+            alt="Proyecto de Branding">
     </div>
 
     <!-- INFORMACIÓN DEL PROYECTO -->
@@ -1431,7 +1387,7 @@
     <div class="ui-lightbox-info">
 
         <div class="ui-lightbox-category">
-            Diseño de Interfaces
+            Branding
         </div>
 
         <h2 id="ui-lightbox-title">
@@ -1545,6 +1501,59 @@
 
 </dialog>
     <script src="./galleries/3d-design.js?v=1"></script>
+    <!-- =====================================
+     MOTION GRAPHICS — VIDEO LIGHTBOX
+====================================== -->
+
+<dialog id="mg-lightbox" class="mg-lightbox">
+
+    <div class="mg-modal-inner">
+
+        <div class="mg-modal-header">
+
+            <span id="mg-modal-channel">
+                MOTION GRAPHICS / CH 01
+            </span>
+
+            <button
+                id="mg-modal-close"
+                class="mg-modal-close"
+                type="button"
+                aria-label="Cerrar video"
+            >
+                &#10005;
+            </button>
+
+        </div>
+
+        <div class="mg-video-container">
+
+            <iframe
+                id="mg-video-player"
+                title="Motion Graphics"
+                allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+                allowfullscreen
+            ></iframe>
+
+        </div>
+
+        <div class="mg-modal-footer">
+
+            <h3 id="mg-modal-title">
+                Motion Graphics
+            </h3>
+
+            <span id="mg-modal-counter">
+                01 / 05
+            </span>
+
+        </div>
+
+    </div>
+
+</dialog>
+<script src="./galleries/motion-graphics.js"></script>
+<script src="https://www.youtube.com/iframe_api"></script>
 </body>
 
 </html>
